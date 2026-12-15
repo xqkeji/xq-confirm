@@ -16,6 +16,7 @@
     }
   },
   "scripts": {
+    "prepare": "git config --local core.hooksPath .githooks || exit 0",
     "dev": "vite serve src/",
     "html": "vite build src/",
     "build": "npx unbuild && npm run convert && npm run min && npx xq-banner",
